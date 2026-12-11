@@ -1,6 +1,6 @@
 package com.serilum.playertrackingcompass.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.playertrackingcompass.util.Reference;
 
 import java.util.Arrays;

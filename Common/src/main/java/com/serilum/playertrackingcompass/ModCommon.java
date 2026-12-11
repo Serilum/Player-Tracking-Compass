@@ -1,7 +1,7 @@
 package com.serilum.playertrackingcompass;
 
-import com.natamus.collective.functions.CreativeModeTabFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.CreativeModeTabFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.playertrackingcompass.config.ConfigHandler;
 import com.serilum.playertrackingcompass.items.CompassSpinsWithoutTargetProperty;
 import com.serilum.playertrackingcompass.items.CompassVariables;

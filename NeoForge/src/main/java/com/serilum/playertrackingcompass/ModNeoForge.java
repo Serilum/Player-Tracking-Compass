@@ -1,7 +1,7 @@
 package com.serilum.playertrackingcompass;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.playertrackingcompass.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.playertrackingcompass.util.Reference;
 import net.neoforged.api.distmarker.Dist;
